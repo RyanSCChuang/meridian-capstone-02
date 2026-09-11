@@ -6,6 +6,7 @@ Updated every time a page is added.
 ## Sources
 
 - [[client-brief]] — Dana Okafor's engagement brief: business context, data inventory, NDA terms, timeline.
+- [[data-handling-checklist]] — governs data receipt, storage, AI-tool use, and disposal for the engagement.
 
 ## Entities
 
