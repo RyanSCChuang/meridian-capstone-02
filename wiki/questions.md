@@ -4,6 +4,7 @@ Grouped by topic. Each question tracks status and provenance.
 
 ## Business Model & Growth
 
+- [ ] **Open** — Does Meridian track what share of its own revenue comes from prepared foods specifically, and how has that trended as it's grown from 6 to 14 stores? — raised by [[prepared-foods-national-trend]]
 - [ ] **Open** — What does "on instinct and a spreadsheet" mean concretely — what's the current decision process being replaced? — raised by [[client-brief]]
 - [ ] **Open** — What does the board meeting in 3 weeks expect to see, and how "preliminary" is acceptable? — raised by [[client-brief]]
 - [ ] **Open** — For the 3-week preliminary board deck: is there any AI-tool-safe data (e.g. store-level sales) that Dana would still consider too sensitive for board-level circulation, such as underperforming store results? — raised by [[data-handling-checklist]]
@@ -20,6 +21,9 @@ Grouped by topic. Each question tracks status and provenance.
 
 - [ ] **Open** — What's the existing informal case for Pasadena as the next site, beyond it being "the obvious next step"? — raised by [[client-brief]]
 - [ ] **Open** — Which named competitors/chains vacated the neighborhoods Meridian expanded into? — raised by [[client-brief]], [[meridian-markets]]
+- [ ] **Open** — Were any specific Fresh & Easy locations in the LA/Orange/Ventura area later reoccupied by Meridian or another specialty/prepared-foods grocer? — raised by [[fresh-and-easy-closure]]
+- [ ] **Open** — Did Haggen's Southern California footprint overlap geographically with the LA/Orange/Ventura counties Meridian operates in? — raised by [[haggen-closure]]
+- [ ] **Open** — How does Meridian view Mother's Market & Kitchen, Tokyo Central, and Vallarta Supermarkets — as direct competitors, adjacent players, or not on their radar at all? — raised by [[california-specialty-grocery-landscape]]
 
 ## Customer & Loyalty
 

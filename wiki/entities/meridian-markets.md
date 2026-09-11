@@ -32,6 +32,20 @@ status: current
 - Bound by an NDA restricting customer/employee data from AI tools;
   sales totals by store/week and store attributes are exempt
   ([[data-handling-checklist]])
+- No public web presence found for a chain matching this name/footprint
+  — likely a course-exercise entity rather than a real, searchable
+  company ([[public-search-meridian-markets]])
+- Its growth pattern (rapidly absorbing vacated leases) parallels
+  Haggen's real 2015 Southern California expansion and collapse — a
+  cautionary comparison, not a confirmed link
+  ([[haggen-closure]])
+- Its "prepared foods" positioning aligns with a genuine, fast-growing
+  national category trend ($52.1B, 28% of deli-prepared meals now
+  replacing restaurant meals) ([[prepared-foods-national-trend]])
+- Competes in a California specialty grocery segment that's ~6% of the
+  overall market, alongside real regional players like Mother's Market
+  & Kitchen, Tokyo Central, and Vallarta Supermarkets
+  ([[california-specialty-grocery-landscape]])
 
 ## Open questions
 - What specifically made the new POS system "an improvement"? → see
@@ -42,7 +56,15 @@ status: current
   → see [[questions]]
 - Which named competitors vacated the neighborhoods Meridian expanded
   into? → see [[questions]]
+- Does Meridian track prepared-foods revenue share and its trend? → see
+  [[questions]]
+- How does Meridian view named California specialty competitors? → see
+  [[questions]]
 
 ## Backlinks
 - [[client-brief]]
 - [[data-handling-checklist]]
+- [[public-search-meridian-markets]]
+- [[haggen-closure]]
+- [[prepared-foods-national-trend]]
+- [[california-specialty-grocery-landscape]]
