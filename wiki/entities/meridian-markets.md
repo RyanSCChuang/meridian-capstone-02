@@ -68,3 +68,4 @@ status: current
 - [[haggen-closure]]
 - [[prepared-foods-national-trend]]
 - [[california-specialty-grocery-landscape]]
+- [[prepared-foods]]

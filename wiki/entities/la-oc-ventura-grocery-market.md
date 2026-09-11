@@ -37,4 +37,5 @@ status: current
 
 ## Backlinks
 - [[fresh-and-easy-closure]]
+- [[haggen-closure]]
 - [[california-specialty-grocery-landscape]]
