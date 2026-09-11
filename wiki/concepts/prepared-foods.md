@@ -24,8 +24,13 @@ entirely, up from 12% in 2017 ([[prepared-foods-national-trend]]).
 competitive differentiators (alongside local sourcing and a smaller
 footprint than national chains) — this category's growth trend is
 direct supporting evidence that the strategic bet is aligned with where
-the broader market is moving, not just an internal assumption.
+the broader market is moving, not just an internal assumption. Grocery
+and convenience stores are also increasingly substituting for
+restaurant visits (36% of surveyed diners shop grocery more often),
+reinforcing that prepared foods is a genuine consumer behavior shift,
+not just a merchandising trend ([[grocery-format-investment-trends]]).
 
 ## Backlinks
 - [[prepared-foods-national-trend]]
 - [[meridian-markets]]
+- [[grocery-format-investment-trends]]

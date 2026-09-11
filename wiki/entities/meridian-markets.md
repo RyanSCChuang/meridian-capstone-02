@@ -46,6 +46,11 @@ status: current
   overall market, alongside real regional players like Mother's Market
   & Kitchen, Tokyo Central, and Vallarta Supermarkets
   ([[california-specialty-grocery-landscape]])
+- Operates in a national climate where specialty grocers are
+  outperforming traditional supermarkets (e.g. Trader Joe's +3% YoY, 6
+  points above the broader sector) and where grocery-anchored real
+  estate investment surged 42% in 2025 — a favorable backdrop for
+  Meridian's own expansion plans ([[grocery-format-investment-trends]])
 
 ## Open questions
 - What specifically made the new POS system "an improvement"? → see
@@ -60,6 +65,9 @@ status: current
   [[questions]]
 - How does Meridian view named California specialty competitors? → see
   [[questions]]
+- Is Meridian's own square-footage-per-store trending toward or away
+  from the smaller-format direction the broader market is moving in? →
+  see [[questions]]
 
 ## Backlinks
 - [[client-brief]]
@@ -69,3 +77,4 @@ status: current
 - [[prepared-foods-national-trend]]
 - [[california-specialty-grocery-landscape]]
 - [[prepared-foods]]
+- [[grocery-format-investment-trends]]
