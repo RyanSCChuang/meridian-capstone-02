@@ -76,3 +76,4 @@ status: current
 - [[california-specialty-grocery-landscape]]
 - [[prepared-foods]]
 - [[grocery-format-investment-trends]]
+- [[gelsons]]
