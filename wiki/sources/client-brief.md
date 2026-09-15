@@ -2,8 +2,8 @@
 title: Client Brief — Meridian Markets
 category: source
 tags: [brief]
-created: 2026-09-11
-updated: 2026-09-11
+created: 2026-09-15
+updated: 2026-09-15
 status: current
 ---
 # Client Brief — Meridian Markets
@@ -66,3 +66,4 @@ Operations, Meridian Markets, August 2026)
 - [[meridian-markets]]
 - [[dana-okafor]]
 - [[data-handling-checklist]]
+- [[la-oc-ventura-grocery-market]]

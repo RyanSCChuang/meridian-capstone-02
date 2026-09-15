@@ -2,8 +2,8 @@
 title: Meridian Markets
 category: entity
 tags: [organization]
-created: 2026-09-11
-updated: 2026-09-11
+created: 2026-09-15
+updated: 2026-09-15
 status: current
 ---
 # Meridian Markets
@@ -39,17 +39,20 @@ status: current
   Haggen's real 2015 Southern California expansion and collapse — a
   cautionary comparison, not a confirmed link
   ([[haggen-closure]])
-- Its "prepared foods" positioning aligns with a genuine, fast-growing
-  national category trend ($52.1B, 28% of deli-prepared meals now
-  replacing restaurant meals) ([[prepared-foods-national-trend]])
-- Competes in a California specialty grocery segment that's ~6% of the
-  overall market, alongside real regional players like Mother's Market
-  & Kitchen, Tokyo Central, and Vallarta Supermarkets
+- Its "prepared foods" ([[prepared-foods]]) positioning aligns with a
+  genuine, fast-growing national category trend: U.S. grocery
+  foodservice reached $52.1B in sales in FMI's 2025 report, and 28% of
+  grocery deli-prepared meals now replace a restaurant meal entirely, up
+  from 12% in 2017 ([[prepared-foods-national-trend]])
+- Competes in a California specialty grocery segment that holds only 6%
+  of the overall U.S. grocery market nationally but is gaining share
+  (alongside discount formats), and includes real regional players such
+  as Mother's Market & Kitchen, Tokyo Central, and Vallarta Supermarkets
   ([[california-specialty-grocery-landscape]])
-- Operates in a national climate where specialty grocers are
-  outperforming traditional supermarkets (e.g. Trader Joe's +3% YoY, 6
-  points above the broader sector) and where grocery-anchored real
-  estate investment surged 42% in 2025 — a favorable backdrop for
+- Operates in a national climate where specialty grocers like Trader
+  Joe's are outperforming traditional supermarkets, and grocery-anchored
+  real estate investment grew to almost $11 billion in 2025 (up 42% from
+  2024, per JLL's Grocery Tracker 2026) — a favorable backdrop for
   Meridian's own expansion plans ([[grocery-format-investment-trends]])
 
 ## Open questions
@@ -61,20 +64,16 @@ status: current
   → see [[questions]]
 - Which named competitors vacated the neighborhoods Meridian expanded
   into? → see [[questions]]
-- Does Meridian track prepared-foods revenue share and its trend? → see
-  [[questions]]
-- How does Meridian view named California specialty competitors? → see
-  [[questions]]
-- Is Meridian's own square-footage-per-store trending toward or away
-  from the smaller-format direction the broader market is moving in? →
-  see [[questions]]
 
 ## Backlinks
 - [[client-brief]]
 - [[data-handling-checklist]]
 - [[public-search-meridian-markets]]
 - [[haggen-closure]]
+- [[fresh-and-easy-closure]]
+- [[la-oc-ventura-grocery-market]]
 - [[prepared-foods-national-trend]]
 - [[california-specialty-grocery-landscape]]
 - [[prepared-foods]]
 - [[grocery-format-investment-trends]]
+- [[gelsons]]

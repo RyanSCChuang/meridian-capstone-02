@@ -1,29 +1,49 @@
 ---
 title: Haggen
 category: entity
-tags: [organization, competitor]
-created: 2026-09-11
-updated: 2026-09-11
+tags: [organization]
+created: 2026-09-15
+updated: 2026-09-15
 status: current
 ---
 # Haggen
 
 ## What we know
-- Pacific Northwest grocery chain that rapidly expanded into Southern
-  California in 2015 by acquiring stores divested during the
-  Albertsons/Safeway merger ([[haggen-closure]])
-- Filed for bankruptcy about six months after entering the Southern
-  California market ([[haggen-closure]])
-- More than two dozen Southern California stores closed, affecting
-  neighborhood grocery access and employment ([[haggen-closure]])
-- Closely parallels Meridian's own described growth pattern — rapidly
-  absorbing a batch of vacated leases — but as a cautionary case of
-  overextension rather than a success story ([[haggen-closure]])
+- Pacific Northwest (Bellingham, WA-based) grocer with just 18 stores in
+  December 2014 ([[haggen-closure]])
+- Acquired 146 stores via an FTC-ordered divestiture tied to the
+  Albertsons-Safeway merger, expanding to roughly 164 stores by spring
+  2015 — about a 9x increase in a matter of months ([[haggen-closure]])
+- Scheduled more than 80 new Southern California openings for 2015;
+  first opened in Burbank, CA (Los Angeles County) in late April 2015, on
+  a site that had been an Albertsons store 48 hours earlier
+  ([[haggen-closure]])
+- Announced layoffs in July 2015 amid expansion struggles
+  ([[haggen-closure]])
+- Filed for Chapter 11 bankruptcy on September 8, 2015 — just months
+  after entering Southern California; $215M in creditor financing kept
+  operations running during asset sales ([[haggen-closure]])
+- Sued Albertsons for over $1 billion, alleging systematic
+  anti-competitive practices across five states during the divestiture
+  ([[haggen-closure]])
+- Collapse attributed (per a USC Marshall School of Business professor)
+  to buying too many stores too quickly, a poor first impression with
+  shoppers, minimal marketing, and a highly competitive Southern
+  California grocery market ([[haggen-closure]])
+- Ultimately sold its remaining 29 stores back to Albertsons; 15 retained
+  the Haggen name ([[haggen-closure]])
+- 11 Southern California closures were in Orange County (Laguna Beach,
+  Mission Viejo, Corona Del Mar, Laguna Niguel, Trabuco Canyon, Ladera
+  Ranch, Tustin, Irvine, Yorba Linda), plus at least one Los Angeles
+  County store (Burbank) — confirming overlap with the LA/OC portion of
+  the market Meridian operates in; no Ventura County location confirmed
+  in research to date ([[haggen-closure]])
 
 ## Open questions
-- Did Haggen's Southern California footprint overlap geographically with
-  the LA/Orange/Ventura counties Meridian operates in? → see
-  [[questions]]
+- Did Haggen's Southern California footprint include any Ventura County
+  locations specifically, and if so did it overlap the specific
+  cities/neighborhoods Meridian expanded into? → see [[questions]]
 
 ## Backlinks
 - [[haggen-closure]]
+- [[la-oc-ventura-grocery-market]]

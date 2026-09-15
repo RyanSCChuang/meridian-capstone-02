@@ -2,8 +2,8 @@
 title: Data Handling Checklist
 category: source
 tags: [checklist]
-created: 2026-09-11
-updated: 2026-09-11
+created: 2026-09-15
+updated: 2026-09-15
 status: current
 ---
 # Data Handling Checklist
