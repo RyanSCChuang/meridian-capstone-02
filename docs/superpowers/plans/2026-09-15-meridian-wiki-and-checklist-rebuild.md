@@ -285,7 +285,7 @@ git commit -m "wiki: scaffold schema, index, and log"
 
 **How to check:**
 ```bash
-grep -c "^### " wiki/CLAUDE.md          # 4 (one per page template)
+grep -c "^### " wiki/CLAUDE.md          # 5 (source/entity/concept/analysis page templates, plus questions.md)
 grep -c "^## " wiki/index.md            # 4 (Sources/Entities/Concepts/Analysis)
 grep "NDA Boundary" wiki/CLAUDE.md      # present
 grep -c "^\[\[" wiki/index.md wiki/log.md  # 0 in each — no entries yet
