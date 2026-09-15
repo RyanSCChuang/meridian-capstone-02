@@ -20,6 +20,8 @@ Grouped by topic. Each question tracks status and provenance.
 
 - [ ] **Open** — What's the existing informal case for Pasadena as the next site, beyond it being "the obvious next step"? — raised by [[client-brief]]
 - [ ] **Open** — Which named competitors/chains vacated the neighborhoods Meridian expanded into? — raised by [[client-brief]], [[meridian-markets]]
+- [ ] **Open** — Were any specific Fresh & Easy locations in the LA/Orange/Ventura area later reoccupied by Meridian or another specialty/prepared-foods grocer? — raised by [[fresh-and-easy-closure]]
+- [ ] **Open** — Did Haggen's Southern California footprint overlap geographically with the LA/Orange/Ventura counties Meridian operates in? — raised by [[haggen-closure]]
 
 ## Customer & Loyalty
 

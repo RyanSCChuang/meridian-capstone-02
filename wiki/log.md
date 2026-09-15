@@ -4,6 +4,10 @@ One entry per ingestion action, newest at the top.
 
 Format: `## YYYY-MM-DD — <source>` followed by a `Pages touched:` list.
 
+## 2026-09-15 — public research (Meridian, competitors, market)
+
+Pages touched: sources/public-search-meridian-markets.md (new), sources/fresh-and-easy-closure.md (new), sources/haggen-closure.md (new), entities/fresh-and-easy.md (new), entities/haggen.md (new), entities/la-oc-ventura-grocery-market.md (new), entities/meridian-markets.md (updated), questions.md (2 entries added), index.md
+
 ## 2026-09-15 — client-brief
 
 Pages touched: sources/client-brief.md (new), entities/meridian-markets.md (new), entities/dana-okafor.md (new), index.md

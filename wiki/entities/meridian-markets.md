@@ -32,6 +32,13 @@ status: current
 - Bound by an NDA restricting customer/employee data from AI tools;
   sales totals by store/week and store attributes are exempt
   ([[data-handling-checklist]])
+- No public web presence found for a chain matching this name/footprint
+  — likely a course-exercise entity rather than a real, searchable
+  company ([[public-search-meridian-markets]])
+- Its growth pattern (rapidly absorbing vacated leases) parallels
+  Haggen's real 2015 Southern California expansion and collapse — a
+  cautionary comparison, not a confirmed link
+  ([[haggen-closure]])
 
 ## Open questions
 - What specifically made the new POS system "an improvement"? → see
@@ -46,3 +53,7 @@ status: current
 ## Backlinks
 - [[client-brief]]
 - [[data-handling-checklist]]
+- [[public-search-meridian-markets]]
+- [[haggen-closure]]
+- [[fresh-and-easy-closure]]
+- [[la-oc-ventura-grocery-market]]
