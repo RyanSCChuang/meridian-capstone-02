@@ -17,7 +17,10 @@ passes); https://en.wikipedia.org/wiki/Mother's_Market_&_Kitchen
 https://en.wikipedia.org/wiki/Vallarta_Supermarkets (Wikipedia, retrieved
 2026-09-15); https://www.iceflower.ai/trends/california/grocery
 (Iceflower, "Grocery & Convenience Trends in California 2026," retrieved
-2026-09-15)
+2026-09-15); https://www.supermarketnews.com/grocery-trends-data/trader-joe-s-specialty-grocers-are-gaining-market-share-report
+(Supermarket News, "Trader Joe's, specialty grocers are gaining market
+share: report," reporting on Consumer Edge's "U.S. Grocery Outlook
+2026," retrieved 2026-09-15)
 
 ## Key facts
 - Nationally, specialty grocery formats hold a 6% share of the overall

@@ -40,9 +40,9 @@ status: current
   in research to date ([[haggen-closure]])
 
 ## Open questions
-- Did Haggen's Southern California footprint overlap geographically with
-  the LA/Orange/Ventura counties Meridian operates in? → see
-  [[questions]]
+- Did Haggen's Southern California footprint include any Ventura County
+  locations specifically, and if so did it overlap the specific
+  cities/neighborhoods Meridian expanded into? → see [[questions]]
 
 ## Backlinks
 - [[haggen-closure]]

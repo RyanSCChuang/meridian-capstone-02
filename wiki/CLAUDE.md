@@ -40,7 +40,11 @@ specific cleared figure.
   ```
 - **Backlinks:** each page ends with a `## Backlinks` section listing
   pages that link to it. Add the backlink at the same time as the
-  forward link.
+  forward link. `## Backlinks` sections list only incoming links from
+  other `sources/`, `entities/`, `concepts/`, and `analysis/` content
+  pages — they never include `index.md`, `questions.md`, `log.md`, or
+  `CLAUDE.md` itself, even when a page links out to `[[questions]]` or
+  similar.
 - **Citations:** claims on entity/concept/analysis pages cite the source
   page that supports them, using the wikilink form, e.g. "Meridian
   operates 14 stores ([[client-brief]])."

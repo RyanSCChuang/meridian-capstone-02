@@ -47,9 +47,9 @@ status: current
 - Were any specific Fresh & Easy locations in the LA/Orange/Ventura area
   later reoccupied by Meridian or another specialty/prepared-foods
   grocer? → see [[questions]]
-- Did Haggen's Southern California footprint overlap geographically with
-  the LA/Orange/Ventura counties Meridian operates in? → see
-  [[questions]]
+- Did Haggen's Southern California footprint include any Ventura County
+  locations specifically, and if so did it overlap the specific
+  cities/neighborhoods Meridian expanded into? → see [[questions]]
 - How does Meridian view Mother's Market, Tokyo Central, and Vallarta
   Supermarkets — as direct competitors, adjacent players, or not on
   their radar at all? → see [[questions]]

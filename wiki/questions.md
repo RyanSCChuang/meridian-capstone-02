@@ -22,7 +22,7 @@ Grouped by topic. Each question tracks status and provenance.
 - [ ] **Open** — What's the existing informal case for Pasadena as the next site, beyond it being "the obvious next step"? — raised by [[client-brief]]
 - [ ] **Open** — Which named competitors/chains vacated the neighborhoods Meridian expanded into? — raised by [[client-brief]], [[meridian-markets]]
 - [ ] **Open** — Were any specific Fresh & Easy locations in the LA/Orange/Ventura area later reoccupied by Meridian or another specialty/prepared-foods grocer? — raised by [[fresh-and-easy-closure]]
-- [ ] **Open** — Did Haggen's Southern California footprint overlap geographically with the LA/Orange/Ventura counties Meridian operates in? — raised by [[haggen-closure]]
+- [ ] **Open** — Did Haggen's Southern California footprint include any Ventura County locations specifically, and if so did it overlap the specific cities/neighborhoods Meridian expanded into? — raised by [[haggen-closure]]
 - [ ] **Open** — Has Meridian considered a smaller-format "micromarket" store type, similar to Gelson's, as an alternative or complement to a full-footprint Pasadena location? — raised by [[grocery-format-investment-trends]], [[gelsons]]
 - [ ] **Open** — Is Meridian's own square-footage-per-store trending toward or away from the smaller-format direction the broader market is moving in? — raised by [[grocery-format-investment-trends]]
 - [ ] **Open** — How does Meridian view Mother's Market, Tokyo Central, and Vallarta Supermarkets — as direct competitors, adjacent players, or not on their radar at all? — raised by [[california-specialty-grocery-landscape]]

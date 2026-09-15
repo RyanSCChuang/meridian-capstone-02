@@ -32,9 +32,10 @@ chain 14 stores` also run, same date)
   matching this name/footprint turned up in either search
 
 ## Questions raised
-- Is "Meridian Markets" a pseudonym/composite used for this course
-  exercise rather than a real, publicly indexed company? → see
-  [[questions]]
+- Given no real, publicly indexed company matching this name/footprint
+  was found, "Meridian Markets" may be a pseudonym/composite used for
+  this course exercise rather than a real company — a meta-question
+  about the exercise itself, not an interview question for Dana.
 
 ## Backlinks
 - [[meridian-markets]]

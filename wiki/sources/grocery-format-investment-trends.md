@@ -10,7 +10,13 @@ status: current
 
 **Origin:** https://www.icsc.com/news-and-views/icsc-exchange/new-grocery-formats-store-growth-and-investment-signal-sector-in-motion
 (ICSC, "Grocery Strategies Shift: New Formats, Store Growth and
-Investment," retrieved 2026-09-15)
+Investment," retrieved 2026-09-15); https://www.jll.com/en-us/insights/market-perspectives/grocery-winners-are-built-for-value-fresh-format-and-convenience
+(JLL, "Grocery Tracker 2026: Who's Winning the Aisle Wars," retrieved
+2026-09-15); https://www.cbre.com/insights/briefs/grocers-adding-more-stores-to-meet-rising-consumer-demand
+(CBRE, "Grocers Adding More Stores to Meet Rising Consumer Demand,"
+retrieved 2026-09-15); https://www.schuckmanrealty.com/the-smart-money-has-decided-institutional-capital-is-flooding-grocery-anchored-retail-june-24-2026/
+(Schuckman Realty, "The Smart Money Has Decided: Institutional Capital
+Is Flooding Grocery-Anchored Retail," retrieved 2026-09-15)
 
 ## Key facts
 - Grocery-anchored real estate investment grew sharply in 2025: deals
@@ -19,14 +25,20 @@ Investment," retrieved 2026-09-15)
   ICSC article attributes it to JLL's Grocery Tracker 2026** ("Last
   year, deals for grocery-anchored centers in the U.S. totaled almost
   $11 billion, up 42% from 2024," per JLL). Institutional investor share
-  of that volume reached 27%, the highest in over a decade, also per
-  JLL's Grocery Tracker 2026 → touches [[meridian-markets]]
-- Separately, CBRE reported $12.8 billion of grocery-anchored investment
-  in the rolling four quarters ending Q1 2026, and found 85% of retail
-  investors favor grocery-anchored centers — the highest preference
-  among all retail property types
-- Best-in-class grocery-anchored centers in top markets are trading at
-  cap rates of roughly 5.25%–5.5%
+  of that volume reached 27%, the highest in over a decade, per JLL's
+  Grocery Tracker 2026 directly (JLL, "Grocery Tracker 2026: Who's
+  Winning the Aisle Wars") → touches [[meridian-markets]]
+- Separately, MSCI reported $12.8 billion of grocery-anchored investment
+  in the rolling four quarters ending Q1 2026 — its largest such total
+  since 2022 — as cited by CBRE; CBRE's own 2026 North American Investor
+  Intentions Survey found 85% of retail investors favor grocery-anchored
+  centers, the highest preference among all retail property types
+  (CBRE, "Grocers Adding More Stores to Meet Rising Consumer Demand")
+- Best-in-class, top-market grocery-anchored centers (strongest credit
+  anchors) are trading at cap rates of roughly 5.25%–5.8%, with
+  stabilized institutional product more broadly underwritten to
+  5.5%–6.25% (Schuckman Realty, June 2026); nationally, cap rates
+  averaged 6.7% at the close of 2025 (JLL Grocery Tracker 2026)
 - Named 2025–2026 grocery-anchored transactions cited in the article:
   Brixton Capital (~$130M across two SoCal-area acquisitions, including
   a $100M purchase of Quad at Whittier in the LA area); Nuveen ($298M
