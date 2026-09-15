@@ -30,6 +30,18 @@ status: current
   research to date ([[haggen-closure]])
 - No real, publicly searchable chain named "Meridian Markets" was found
   operating in this market ([[public-search-meridian-markets]])
+- Real, currently-operating specialty grocery competitors in this
+  market: Mother's Market & Kitchen (11 locations, Southern California,
+  founded 1978 in Costa Mesa), Tokyo Central (Japanese specialty grocer
+  operating across California, the fastest-growing tracked California
+  chain in 2026 at +19.8% YoY), and Vallarta Supermarkets (55 California
+  locations as of June 2024, headquartered in Santa Clarita, serving
+  Latino communities) ([[california-specialty-grocery-landscape]])
+- Gelson's, a Southern California grocer, has opened small-format
+  "ReCharge by Gelson's" micromarket locations directly in this market —
+  Costa Mesa (5,400 sq ft) and Santa Ana (3,000 sq ft), both Orange
+  County cities — pairing groceries/hot food with EV fast-charging
+  ([[grocery-format-investment-trends]]); see [[gelsons]]
 
 ## Open questions
 - Were any specific Fresh & Easy locations in the LA/Orange/Ventura area
@@ -38,7 +50,11 @@ status: current
 - Did Haggen's Southern California footprint overlap geographically with
   the LA/Orange/Ventura counties Meridian operates in? → see
   [[questions]]
+- How does Meridian view Mother's Market, Tokyo Central, and Vallarta
+  Supermarkets — as direct competitors, adjacent players, or not on
+  their radar at all? → see [[questions]]
 
 ## Backlinks
 - [[fresh-and-easy-closure]]
 - [[haggen-closure]]
+- [[california-specialty-grocery-landscape]]

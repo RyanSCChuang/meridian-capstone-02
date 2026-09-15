@@ -39,6 +39,21 @@ status: current
   Haggen's real 2015 Southern California expansion and collapse — a
   cautionary comparison, not a confirmed link
   ([[haggen-closure]])
+- Its "prepared foods" ([[prepared-foods]]) positioning aligns with a
+  genuine, fast-growing national category trend: U.S. grocery
+  foodservice reached $52.1B in sales in FMI's 2025 report, and 28% of
+  grocery deli-prepared meals now replace a restaurant meal entirely, up
+  from 12% in 2017 ([[prepared-foods-national-trend]])
+- Competes in a California specialty grocery segment that holds only 6%
+  of the overall U.S. grocery market nationally but is gaining share
+  (alongside discount formats), and includes real regional players such
+  as Mother's Market & Kitchen, Tokyo Central, and Vallarta Supermarkets
+  ([[california-specialty-grocery-landscape]])
+- Operates in a national climate where specialty grocers like Trader
+  Joe's are outperforming traditional supermarkets, and grocery-anchored
+  real estate investment grew to almost $11 billion in 2025 (up 42% from
+  2024, per JLL's Grocery Tracker 2026) — a favorable backdrop for
+  Meridian's own expansion plans ([[grocery-format-investment-trends]])
 
 ## Open questions
 - What specifically made the new POS system "an improvement"? → see
@@ -57,3 +72,7 @@ status: current
 - [[haggen-closure]]
 - [[fresh-and-easy-closure]]
 - [[la-oc-ventura-grocery-market]]
+- [[prepared-foods-national-trend]]
+- [[california-specialty-grocery-landscape]]
+- [[prepared-foods]]
+- [[grocery-format-investment-trends]]
