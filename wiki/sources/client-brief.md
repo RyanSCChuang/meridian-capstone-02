@@ -66,3 +66,4 @@ Operations, Meridian Markets, August 2026)
 - [[meridian-markets]]
 - [[dana-okafor]]
 - [[data-handling-checklist]]
+- [[la-oc-ventura-grocery-market]]

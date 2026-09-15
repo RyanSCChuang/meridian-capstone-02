@@ -54,4 +54,3 @@ https://patch.com/california/moorpark/fresh-easy-to-close-socal-stores-7f63e490
 ## Backlinks
 - [[fresh-and-easy]]
 - [[la-oc-ventura-grocery-market]]
-- [[meridian-markets]]
