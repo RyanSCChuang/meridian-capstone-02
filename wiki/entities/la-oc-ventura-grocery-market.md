@@ -42,6 +42,15 @@ status: current
   Costa Mesa (5,400 sq ft) and Santa Ana (3,000 sq ft), both Orange
   County cities — pairing groceries/hot food with EV fast-charging
   ([[grocery-format-investment-trends]]); see [[gelsons]]
+- Bristol Farms (13 LA-area locations, founded 1982) and Erewhon are both
+  real, currently-operating specialty grocers in this market, competing
+  directly on a utility/breadth-vs-premium/scarcity axis around prepared
+  foods pricing ([[bristol-farms-erewhon-competition]]); see
+  [[bristol-farms]], [[erewhon]]
+- Nationally, new grocery store growth is concentrated in the Southeast
+  (215 of 400 tracked 2025 openings, led by Florida) — a contrast to
+  this market, which sees no comparable growth-hotspot mention in
+  research to date ([[jll-grocery-winners-2026]])
 
 ## Open questions
 - Were any specific Fresh & Easy locations in the LA/Orange/Ventura area
@@ -58,3 +67,7 @@ status: current
 - [[fresh-and-easy-closure]]
 - [[haggen-closure]]
 - [[california-specialty-grocery-landscape]]
+- [[bristol-farms-erewhon-competition]]
+- [[bristol-farms]]
+- [[erewhon]]
+- [[jll-grocery-winners-2026]]

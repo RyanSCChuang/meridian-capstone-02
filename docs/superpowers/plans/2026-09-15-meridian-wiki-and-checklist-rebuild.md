@@ -31,14 +31,14 @@
 **Interfaces:**
 - Produces: a clean slate — no file under `wiki/` or at `docs/data-handling-checklist.md` exists after this task. Every later task creates new files only; none of them modify a file this task touches.
 
-- [ ] **Step 1: Remove the files via git**
+- [x] **Step 1: Remove the files via git**
 
 ```bash
 git rm -r wiki
 git rm docs/data-handling-checklist.md
 ```
 
-- [ ] **Step 2: Commit**
+- [x] **Step 2: Commit**
 
 ```bash
 git commit -m "wiki: remove prior wiki and checklist for redesign rebuild
@@ -71,7 +71,7 @@ git show HEAD~1:wiki/CLAUDE.md | head -5  # prior content still recoverable
 - Consumes: nothing (first content-creating task).
 - Produces: the schema every later task must follow — page templates for `source`/`entity`/`concept`/`analysis`, the `questions.md` line format, and the ingestion/query/lint workflows. Later tasks reference `wiki/CLAUDE.md` by name but don't need to quote it.
 
-- [ ] **Step 1: Write `wiki/CLAUDE.md`**
+- [x] **Step 1: Write `wiki/CLAUDE.md`**
 
 ```markdown
 # Wiki Schema — Meridian Research Wiki
@@ -247,7 +247,7 @@ workshop):
 - Questions marked answered without a linked resolution note.
 ```
 
-- [ ] **Step 2: Write `wiki/index.md`**
+- [x] **Step 2: Write `wiki/index.md`**
 
 ```markdown
 # Wiki Index
@@ -264,7 +264,7 @@ Updated every time a page is added.
 ## Analysis
 ```
 
-- [ ] **Step 3: Write `wiki/log.md`**
+- [x] **Step 3: Write `wiki/log.md`**
 
 ```markdown
 # Wiki Change Log
@@ -274,7 +274,7 @@ One entry per ingestion action, newest at the top.
 Format: `## YYYY-MM-DD — <source>` followed by a `Pages touched:` list.
 ```
 
-- [ ] **Step 4: Commit**
+- [x] **Step 4: Commit**
 
 ```bash
 git add wiki/CLAUDE.md wiki/index.md wiki/log.md
@@ -302,7 +302,7 @@ grep -c "^\[\[" wiki/index.md wiki/log.md  # 0 in each — no entries yet
 - Consumes: `raw/client-brief.md` (facts and NDA terms).
 - Produces: the document Task 4's `wiki/sources/data-handling-checklist.md` summarizes, and the "Open Questions for Dana" list Task 4's `questions.md` seed draws from.
 
-- [ ] **Step 1: Write `docs/data-handling-checklist.md`**
+- [x] **Step 1: Write `docs/data-handling-checklist.md`**
 
 ```markdown
 # Data Handling Checklist — Meridian Markets Capstone
@@ -478,7 +478,7 @@ scope matches the categories listed in this checklist.
 |      |      |           |      |
 ```
 
-- [ ] **Step 2: Commit**
+- [x] **Step 2: Commit**
 
 ```bash
 git add docs/data-handling-checklist.md
@@ -512,7 +512,7 @@ grep "Sign-Off" docs/data-handling-checklist.md          # present
 - Consumes: `raw/client-brief.md`, `docs/data-handling-checklist.md` (Task 3), the templates and `questions.md` format from `wiki/CLAUDE.md` (Task 2).
 - Produces: `[[client-brief]]`, `[[data-handling-checklist]]`, `[[meridian-markets]]`, `[[dana-okafor]]` — wikilink targets Tasks 5 and 6 will link to and extend.
 
-- [ ] **Step 1: Write `wiki/sources/client-brief.md`**
+- [x] **Step 1: Write `wiki/sources/client-brief.md`**
 
 ```markdown
 ---
@@ -585,7 +585,7 @@ Operations, Meridian Markets, August 2026)
 - [[data-handling-checklist]]
 ```
 
-- [ ] **Step 2: Write `wiki/sources/data-handling-checklist.md`**
+- [x] **Step 2: Write `wiki/sources/data-handling-checklist.md`**
 
 ```markdown
 ---
@@ -630,7 +630,7 @@ status: current
 - [[client-brief]]
 ```
 
-- [ ] **Step 3: Write `wiki/entities/meridian-markets.md`**
+- [x] **Step 3: Write `wiki/entities/meridian-markets.md`**
 
 ```markdown
 ---
@@ -683,7 +683,7 @@ status: current
 - [[data-handling-checklist]]
 ```
 
-- [ ] **Step 4: Write `wiki/entities/dana-okafor.md`**
+- [x] **Step 4: Write `wiki/entities/dana-okafor.md`**
 
 ```markdown
 ---
@@ -719,7 +719,7 @@ status: current
 - [[client-brief]]
 ```
 
-- [ ] **Step 5: Write `wiki/questions.md`**
+- [x] **Step 5: Write `wiki/questions.md`**
 
 ```markdown
 # Interview Questions
@@ -755,7 +755,7 @@ Grouped by topic. Each question tracks status and provenance.
 - [ ] **Open** — Is there any condition under which aggregated labor data (e.g. store-level average scheduled hours per week) would be approved for AI-tool use, or is labor data off-limits to AI tools in all forms, no exceptions? — raised by [[data-handling-checklist]]
 ```
 
-- [ ] **Step 6: Update `wiki/index.md`**
+- [x] **Step 6: Update `wiki/index.md`**
 
 Add under the relevant headers:
 
@@ -771,7 +771,7 @@ Add under the relevant headers:
 - [[dana-okafor]] — VP of Operations, primary contact for this engagement.
 ```
 
-- [ ] **Step 7: Update `wiki/log.md`**
+- [x] **Step 7: Update `wiki/log.md`**
 
 Add at the top (below the header/format lines):
 
@@ -785,7 +785,7 @@ Pages touched: sources/client-brief.md (new), entities/meridian-markets.md (new)
 Pages touched: sources/data-handling-checklist.md (new), questions.md (13 entries added across 5 topics), index.md
 ```
 
-- [ ] **Step 8: Commit**
+- [x] **Step 8: Commit**
 
 ```bash
 git add wiki/sources/client-brief.md wiki/sources/data-handling-checklist.md \
@@ -833,31 +833,31 @@ Every name printed should match a file under `wiki/sources/`, `wiki/entities/`, 
 
 This task requires live research — do not fabricate citations. Use `WebSearch` then `WebFetch` for each topic below, extract only facts the fetched page actually states, and cite the real URL in each source page's `**Origin:**` line.
 
-- [ ] **Step 1: Research and write `wiki/sources/public-search-meridian-markets.md`**
+- [x] **Step 1: Research and write `wiki/sources/public-search-meridian-markets.md`**
 
 Search: `"Meridian Markets" specialty grocery Los Angeles Orange Ventura`. Goal: confirm whether a real, public specialty grocery chain matching this name/footprint (14 stores, LA/OC/Ventura) exists. Write a source page (using the source template from `wiki/CLAUDE.md`) whose `## Key facts` states what the search did and did not turn up, with the searched query and date in `**Origin:**`.
 
-- [ ] **Step 2: Research and write `wiki/sources/fresh-and-easy-closure.md`**
+- [x] **Step 2: Research and write `wiki/sources/fresh-and-easy-closure.md`**
 
 Search: `Fresh & Easy 2015 closure Southern California grocery stores`. Extract: how many stores closed, when, and geographic scope. Write the source page per template, citing the real article URL(s) found.
 
-- [ ] **Step 3: Research and write `wiki/sources/haggen-closure.md`**
+- [x] **Step 3: Research and write `wiki/sources/haggen-closure.md`**
 
 Search: `Haggen Southern California 2015 bankruptcy rapid expansion Albertsons stores`. Extract: the scale and speed of Haggen's Southern California expansion, and what caused its 2015 collapse. Write the source page per template, citing the real article URL(s) found.
 
-- [ ] **Step 4: Write `wiki/entities/fresh-and-easy.md`**
+- [x] **Step 4: Write `wiki/entities/fresh-and-easy.md`**
 
 Entity page per template, `## What we know` populated only from facts captured in Step 2's source page, each citing `([[fresh-and-easy-closure]])`.
 
-- [ ] **Step 5: Write `wiki/entities/haggen.md`**
+- [x] **Step 5: Write `wiki/entities/haggen.md`**
 
 Entity page per template, `## What we know` populated only from facts captured in Step 3's source page, each citing `([[haggen-closure]])`.
 
-- [ ] **Step 6: Write `wiki/entities/la-oc-ventura-grocery-market.md`**
+- [x] **Step 6: Write `wiki/entities/la-oc-ventura-grocery-market.md`**
 
 Entity page per template, `category: entity`, `tags: [market]`. `## What we know` should note this is the regional market Meridian competes in, and any geographic-overlap facts surfaced by Steps 2–3 (e.g. whether Fresh & Easy or Haggen locations overlapped LA/OC/Ventura), citing the relevant source pages.
 
-- [ ] **Step 7: Update `wiki/entities/meridian-markets.md`**
+- [x] **Step 7: Update `wiki/entities/meridian-markets.md`**
 
 Append to `## What we know`:
 ```markdown
@@ -871,7 +871,7 @@ Append to `## What we know`:
 ```
 (Adjust wording only if Steps 1–3's actual findings differ from this — the citations and the entities they point to must still resolve.) Update `updated:` in the frontmatter to `2026-09-15`. Add `[[public-search-meridian-markets]]`, `[[haggen-closure]]`, `[[fresh-and-easy-closure]]` to `## Backlinks` if the new facts cite them.
 
-- [ ] **Step 8: Update `wiki/questions.md`**
+- [x] **Step 8: Update `wiki/questions.md`**
 
 Add under `## Expansion Strategy` (create the header if it isn't there — it should already exist from Task 4 with 2 entries):
 ```markdown
@@ -879,11 +879,11 @@ Add under `## Expansion Strategy` (create the header if it isn't there — it sh
 - [ ] **Open** — Did Haggen's Southern California footprint overlap geographically with the LA/Orange/Ventura counties Meridian operates in? — raised by [[haggen-closure]]
 ```
 
-- [ ] **Step 9: Update `wiki/index.md`**
+- [x] **Step 9: Update `wiki/index.md`**
 
 Add the 3 new source pages and 3 new entity pages under their headers, one-line summaries reflecting what Steps 1–6 actually found.
 
-- [ ] **Step 10: Update `wiki/log.md`**
+- [x] **Step 10: Update `wiki/log.md`**
 
 Add at the top:
 ```markdown
@@ -892,7 +892,7 @@ Add at the top:
 Pages touched: sources/public-search-meridian-markets.md (new), sources/fresh-and-easy-closure.md (new), sources/haggen-closure.md (new), entities/fresh-and-easy.md (new), entities/haggen.md (new), entities/la-oc-ventura-grocery-market.md (new), entities/meridian-markets.md (updated), questions.md (2 entries added), index.md
 ```
 
-- [ ] **Step 11: Commit**
+- [x] **Step 11: Commit**
 
 ```bash
 git add wiki/sources/public-search-meridian-markets.md wiki/sources/fresh-and-easy-closure.md \
@@ -935,27 +935,27 @@ For every `[[wikilink]]` in the 7 new/modified pages, confirm the target file ex
 
 Same research discipline as Task 5: real search, real citations, no fabricated facts.
 
-- [ ] **Step 1: Research and write `wiki/sources/prepared-foods-national-trend.md`**
+- [x] **Step 1: Research and write `wiki/sources/prepared-foods-national-trend.md`**
 
 Search: `prepared foods grocery category growth national trend market size`. Extract: market size, growth rate, and how prepared foods compare to restaurant-meal substitution, with real figures cited to the source found.
 
-- [ ] **Step 2: Research and write `wiki/sources/california-specialty-grocery-landscape.md`**
+- [x] **Step 2: Research and write `wiki/sources/california-specialty-grocery-landscape.md`**
 
 Search: `California specialty grocery market share competitors Mother's Market Tokyo Central Vallarta Supermarkets`. Extract: specialty grocery's share of the overall market and named regional competitors actually surfaced by the search.
 
-- [ ] **Step 3: Research and write `wiki/sources/grocery-format-investment-trends.md`**
+- [x] **Step 3: Research and write `wiki/sources/grocery-format-investment-trends.md`**
 
 Search: `ICSC grocery-anchored real estate investment trends 2025 small-format micromarket Gelson's`. Extract: investment trend figures, named format shifts, and Gelson's micromarket format specifically if the search surfaces it.
 
-- [ ] **Step 4: Write `wiki/entities/gelsons.md`**
+- [x] **Step 4: Write `wiki/entities/gelsons.md`**
 
 Entity page per template, `## What we know` populated from Step 3's findings about Gelson's, citing `([[grocery-format-investment-trends]])`.
 
-- [ ] **Step 5: Write `wiki/concepts/prepared-foods.md`**
+- [x] **Step 5: Write `wiki/concepts/prepared-foods.md`**
 
 Concept page per template. `## Definition` states what "prepared foods" means as a grocery category. `## Why it matters here` ties it to Meridian's stated competitive positioning, citing `[[prepared-foods-national-trend]]` and linking `[[meridian-markets]]`.
 
-- [ ] **Step 6: Update `wiki/entities/meridian-markets.md`**
+- [x] **Step 6: Update `wiki/entities/meridian-markets.md`**
 
 Append to `## What we know` (adjust wording to match Steps 1–3's actual findings, keep the citations resolvable):
 ```markdown
@@ -971,11 +971,11 @@ Append to `## What we know` (adjust wording to match Steps 1–3's actual findin
 ```
 Add `[[prepared-foods-national-trend]]`, `[[california-specialty-grocery-landscape]]`, `[[prepared-foods]]`, `[[grocery-format-investment-trends]]` to `## Backlinks`.
 
-- [ ] **Step 7: Update `wiki/entities/la-oc-ventura-grocery-market.md`**
+- [x] **Step 7: Update `wiki/entities/la-oc-ventura-grocery-market.md`**
 
 Append any regional-competitor or market-share facts from Steps 2–3 that weren't already captured in Task 5, each citing the relevant source page.
 
-- [ ] **Step 8: Update `wiki/questions.md`**
+- [x] **Step 8: Update `wiki/questions.md`**
 
 Add under `## Business Model & Growth`:
 ```markdown
@@ -989,11 +989,11 @@ Add under `## Expansion Strategy`:
 ```
 (Replace the bracketed phrase with the actual competitor names Step 2 finds.)
 
-- [ ] **Step 9: Update `wiki/index.md`**
+- [x] **Step 9: Update `wiki/index.md`**
 
 Add the 3 new source pages, `gelsons` under Entities, `prepared-foods` under Concepts, one-line summaries reflecting actual findings.
 
-- [ ] **Step 10: Update `wiki/log.md`**
+- [x] **Step 10: Update `wiki/log.md`**
 
 Add at the top:
 ```markdown
@@ -1002,7 +1002,7 @@ Add at the top:
 Pages touched: sources/prepared-foods-national-trend.md (new), sources/california-specialty-grocery-landscape.md (new), sources/grocery-format-investment-trends.md (new), entities/gelsons.md (new), concepts/prepared-foods.md (new), entities/meridian-markets.md (updated), entities/la-oc-ventura-grocery-market.md (updated), questions.md (4 entries added), index.md
 ```
 
-- [ ] **Step 11: Commit**
+- [x] **Step 11: Commit**
 
 ```bash
 git add wiki/sources/prepared-foods-national-trend.md wiki/sources/california-specialty-grocery-landscape.md \
@@ -1033,7 +1033,7 @@ ls wiki/concepts/prepared-foods.md wiki/entities/gelsons.md   # both exist
 - Consumes: the entire wiki as built by Tasks 1–6.
 - Produces: a wiki that passes every check in `wiki/CLAUDE.md`'s Linting workflow.
 
-- [ ] **Step 1: Check for broken wikilinks**
+- [x] **Step 1: Check for broken wikilinks**
 
 ```bash
 grep -roh '\[\[[a-z0-9-]*\]\]' wiki --include='*.md' | sed 's/\[\[//;s/\]\]//' | sort -u > /tmp/wiki-link-targets.txt
@@ -1043,7 +1043,7 @@ comm -23 /tmp/wiki-link-targets.txt /tmp/wiki-existing-pages.txt
 ```
 Anything printed by the last command is a broken link — either create the missing page or fix the link. Expected output: empty.
 
-- [ ] **Step 2: Check for orphan pages**
+- [x] **Step 2: Check for orphan pages**
 
 For each file under `wiki/sources/`, `wiki/entities/`, `wiki/concepts/`, confirm its slug appears as a `[[wikilink]]` somewhere else in the wiki:
 ```bash
@@ -1055,7 +1055,7 @@ done
 ```
 Expected output: empty. If any page prints, add a link to it from the page that should reference it (usually its own `## Backlinks` target already links back, but check the *forward* link exists too).
 
-- [ ] **Step 3: Check every page ends with a populated `## Backlinks` section**
+- [x] **Step 3: Check every page ends with a populated `## Backlinks` section**
 
 ```bash
 for f in wiki/sources/*.md wiki/entities/*.md wiki/concepts/*.md; do
@@ -1064,7 +1064,7 @@ done
 ```
 Expected output: empty. For each page, confirm `## Backlinks` lists every other page that links to it (cross-check against Step 2's grep).
 
-- [ ] **Step 4: Check `index.md` completeness**
+- [x] **Step 4: Check `index.md` completeness**
 
 ```bash
 find wiki/sources wiki/entities wiki/concepts wiki/analysis -name '*.md' 2>/dev/null | xargs -n1 basename | sed 's/\.md$//' | sort > /tmp/all-pages.txt
@@ -1073,14 +1073,14 @@ comm -23 /tmp/all-pages.txt /tmp/indexed-pages.txt
 ```
 Expected output: empty (every page is listed in `index.md`). Add any missing entries.
 
-- [ ] **Step 5: Check `questions.md` count and NDA boundary**
+- [x] **Step 5: Check `questions.md` count and NDA boundary**
 
 ```bash
 grep -c "raised by" wiki/questions.md   # every question has provenance — should equal the total open-question count (19)
 grep -rl "loyalty member\|employee name\|payroll" wiki/ --include='*.md'   # expected: empty — no extract-derived content anywhere
 ```
 
-- [ ] **Step 6: Fix any issues found, then commit if anything changed**
+- [x] **Step 6: Fix any issues found, then commit if anything changed**
 
 ```bash
 git add -A wiki/

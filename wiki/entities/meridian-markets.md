@@ -54,6 +54,13 @@ status: current
   real estate investment grew to almost $11 billion in 2025 (up 42% from
   2024, per JLL's Grocery Tracker 2026) — a favorable backdrop for
   Meridian's own expansion plans ([[grocery-format-investment-trends]])
+- Operates against a national backdrop of food-at-home prices up over
+  30% since early 2020, private-label spending surging 30% since 2021
+  (now >21% of grocery spending), and value/fresh-format winners
+  (Trader Joe's, Whole Foods, Aldi) gaining foot traffic while
+  traditional supermarkets like Kroger stay flat — context relevant to
+  Meridian's own pricing and format positioning
+  ([[jll-grocery-winners-2026]])
 
 ## Open questions
 - What specifically made the new POS system "an improvement"? → see
@@ -77,3 +84,4 @@ status: current
 - [[prepared-foods]]
 - [[grocery-format-investment-trends]]
 - [[gelsons]]
+- [[jll-grocery-winners-2026]]

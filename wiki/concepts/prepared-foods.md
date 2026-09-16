@@ -36,6 +36,11 @@ raises an open question the wiki doesn't yet have an answer to: whether
 Meridian actually tracks prepared foods as a distinct share of its own
 revenue, or whether "prepared foods" is more marketing narrative than
 measured category performance internally ([[prepared-foods-national-trend]]).
+A concrete, current example of this dynamic playing out in Meridian's
+own regional market: [[bristol-farms]] and [[erewhon]] compete explicitly
+on prepared-foods pricing and positioning, one emphasizing utility and
+breadth, the other scarcity and premium branding
+([[bristol-farms-erewhon-competition]]).
 Nationally, specialty grocery formats — the category Meridian competes
 in — hold only a 6% share of the overall grocery market but are one of
 the few formats gaining share, alongside discount
@@ -49,3 +54,4 @@ expansion plans ([[grocery-format-investment-trends]]).
 - [[grocery-format-investment-trends]]
 - [[california-specialty-grocery-landscape]]
 - [[meridian-markets]]
+- [[bristol-farms-erewhon-competition]]
